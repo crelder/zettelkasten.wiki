@@ -1,13 +1,17 @@
-#Zettelkasten
+# Zettelkasten
 
-##Problem Statement
+## Problem Statement
 
-##Solution requirements
+## Solution requirements
 
-##Proposed Solution
+## Proposed Solution
 
-##Insert thoughts
+## Insert thoughts
 
-##Use of the system
+## Use of the system
 
-##Supporting programms
+## Supporting programs
+
+## Limits of the Zettelkasten
+
+## Source of inspiration
