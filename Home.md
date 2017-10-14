@@ -8,7 +8,7 @@
 
 ## Insert thoughts
 
-## Use of the system
+## Use the zettelkasten
 
 ## Supporting programs
 
