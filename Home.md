@@ -16,7 +16,7 @@ The personal knowledge management system (in the following referred to as „sys
 4. Good input: the outcome of a system depends on the input. I have to make sure that no „bad“ input enters the system. No matter how good the system is, if you enter bad input, the system will have bad output (f(shit) = shit, independent from the systems‘ quality). Bad thoughts are not own thoughts and merely copy past of what someone else said or wrote. Good thoughts are when I got a point (of someone else) and I can describe it in my own words in a consistent prose text.
 
 ## Proposed Solution
-One folder on your computer („/zettelkasten“) holds all your thoughts in form of a scan of a DIN A6 „zettel“ (in German this means „slip of paper“, there the name zettelkasten comes there from). (Picture of files). These scans have the png-file format. It is a world wide standard for pictures.
+One folder on your computer („/zettelkasten“) holds all your thoughts in form of a scan of a DIN A6 „zettel“ (in German this means „slip of paper“, there the name zettelkasten comes there from). ![zettelkasten](https://github.com/crelder/zettelkasten/blob/master/zettelkasten.png). These scans have the png-file format. It is a world wide standard for pictures.
 The name of every scan contains all the metadata of that thought. Examples are
 - 170105a - Entrepreneurship research, Small and medium sized companies, new ventures - Bögenhold2016.png
 - 170115r - Economic growth, wealth, social conflicts - 170128h.png
