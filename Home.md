@@ -18,27 +18,29 @@ The personal knowledge management system (in the following referred to as „sys
 ## Proposed Solution
 One folder on your computer („/zettelkasten“) holds all your thoughts in form of a scan of a DIN A6 „zettel“ (in German this means „slip of paper“, there the name zettelkasten comes there from). (Picture of files). These scans have the png-file format. It is a world wide standard for pictures.
 The name of every scan contains all the metadata of that thought. Examples are
-	•	170105a - Entrepreneurship research, Small and medium sized companies, new ventures - Bögenhold2016.png
-	•	170115r - Economic growth, wealth, social conflicts - 170128h.png
-170806a - Penrose-Stairs, Shepard-Scale - Movie Dunkirk - 170512f.png
+- 170105a - Entrepreneurship research, Small and medium sized companies, new ventures - Bögenhold2016.png
+- 170115r - Economic growth, wealth, social conflicts - 170128h.png
+- 170806a - Penrose-Stairs, Shepard-Scale - Movie Dunkirk - 170512f.png
 
 The name has always the following format:
 [ID] - [Keywords] - [Source] - [Links to other zettel]
-	•	ID: mandatory: date + small letter
-	•	Keywords: mandatory: Keywords, comma separated (Bilder beispiele Suchen)
-Source: optional: Books: Authors Last Name and year and page (e.g. „Welter2011 172“). Everything else:  „Conversation Alex 2017“, „Movie Matrix“. Via the source field you can rediscover a thought. E.g. „what were the thoughts that I had reading the book of Welter 2011?“, „Alex told me something interesting this year, what was it?“, „in the movie matrix was something interesting I thought about.“ (Bilder beispiele Suchen)
-	•	Links to other zettel: optional: if you thought about another zettel while writing a new zettel, you can add the zettelsnumber at the end as a link. Other zettel IDs, comma separated (e.g. „170415e, 170501a“). With a program you can find all the connections.
+- ID: mandatory: date + small letter
+- Keywords: mandatory: Keywords, comma separated (Bilder beispiele Suchen)
+- Source: optional: Books: Authors Last Name and year and page (e.g. „Welter2011 172“). Everything else:  „Conversation Alex 2017“, „Movie Matrix“. Via the source field you can rediscover a thought. E.g. „what were the thoughts that I had reading the book of Welter 2011?“, „Alex told me something interesting this year, what was it?“, „in the movie matrix was something interesting I thought about.“ (Bilder beispiele Suchen)
+- Links to other zettel: optional: if you thought about another zettel while writing a new zettel, you can add the zettelnumber at the end as a link. Other zettel IDs, comma separated (e.g. „170415e, 170501a“). With a program you can find all the connections.
 
-consciously chosen limits
-	•	You decide to use only one language
-You decide to use only one file format (here it is png)
-Only scans of handwritten zettel enter your zettelkasten. No txt files.
+Consciously chosen limits
+- You decide to use only one language
+- You decide to use only one file format (here it is png)
+- Only scans of handwritten zettel enter your zettelkasten. No txt files.
 
 ## How you enter thoughts
 You write your thought on a piece of paper (e.g. consistently on DIN A6). I always use the following scheme (Bild mit Datum, Keywords, Source).
-Scans are done fast and easily via the document scanner in the dropbox app (siehe Bild). The new scans are then synchronised to your computer and the copy pasted to a preparation directory called „zettel“. 
+
+Scans are done fast and easily via the document scanner in the dropbox app (siehe Bild). The new scans are then synchronized to your computer and the copy pasted to a preparation directory called „zettel“. 
 
 Here you name all the filenames in the above described format by looking at the meta data you wrote on the zettel. The letter of the ID you select by looking in the folder zettelkasten and zettel if there is already such an ID and assign a small letter to get a unique ID. You can also assign letter automatically by executing the program „buildIDs.py“ (see below), which saves you some monotonous work.
+
 Zettel that have the correct file format are then copied in the folder „zettelkasten“. This folder only increases. It never decreases, because you never delete a thought. If you want to correct or change something, you write a new thought on a piece of paper and link it to the original thought. Handwritten zettel are kept in a wooden box.
 
 ## Use the zettelkasten
