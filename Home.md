@@ -44,6 +44,7 @@ Here you name all the filenames in the above described format by looking at the 
 Zettel that have the correct file format are then copied in the folder „zettelkasten“. This folder only increases. It never decreases, because you never delete a thought. If you want to correct or change something, you write a new thought on a piece of paper and link it to the original thought. Handwritten zettel are kept in a wooden box.
 
 ## Use the zettelkasten
+Test
 
 ## Supporting python programs
 All programs run with python3. You can install it here: https://www.python.org/downloads/. After the installation you can run the programs by navigating in the terminal (Mac) or cmd (Windows) to the folder of the programs and type „python NAMEOFTHEPROGRAM.py“ or „py NAMEOFTHEPROGRAM.py“. „.py“ stands for python-files.
