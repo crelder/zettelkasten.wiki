@@ -9,13 +9,13 @@ The project tries to solve the question „What to do with a good thought?“. S
 - discover relevant thoughts, which I do not know they exist in my system
 
 ## Proposed Solution
-One folder on your computer („C://zettelkasten“) holds all your thoughts in form of a scan of a DIN A6 „zettel“ (in German this means „slip of paper“, there the name zettelkasten comes there from). These scans have the png-file format. It is a world wide standard for pictures.
+One folder on your computer („/zettelkasten“) holds all your thoughts in form of a scan of a DIN A6 „zettel“ (in German this means „slip of paper“, there the name zettelkasten comes from - "kasten" in German means "box"). These scans have the png-file format. It is a world wide standard for pictures.
 
 ![zettelkasten](https://github.com/crelder/zettelkasten/blob/master/zettelkasten.png) 
 
-The filename of every scan contains all the metadata of that thought. Examples are
+The filename of every scaned "zettel" contains all the metadata of that thought. Example filenames are
 - 170105a - Entrepreneurship research, Small and medium sized companies, New ventures - Bögenhold2016.png
-- 170115r - Economic growth, Wealth, Social conflicts - 170128h.png
+- 170115r - Economic growth, Wealth, Social conflicts - 170128h.png“
 - 170806a - Penrose-Stairs, Shepard-Scale - Movie Dunkirk - 170512f.png
 
 The name has always the following format: [ID] - [Keywords] - [Source] - [Links to other zettel]
