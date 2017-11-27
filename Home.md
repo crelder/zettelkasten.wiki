@@ -90,13 +90,13 @@ Handwritten zettel are kept in a wooden box ordered by date.
 
 ## Maintenance and advanced use
 
-1. Synchronize your folder "/zettelkasten" e.g. with dropbox (link) or owncloud (link) to have a remote backup or synchronize it to your tablet, phone or other computers.
+* Synchronize your folder "/zettelkasten" e.g. with dropbox (link) or owncloud (link) to have a remote backup or synchronize it to your tablet, phone or other computers.
 
-2. Every few months you can generate a metadata list which you print out (use the program `backup.py`). If your computer breaks down, you can completely recover your zettelkasten by using this list and the zettel in your wooden box.
+* Every few months you can generate a metadata list which you print out (use the program `backup.py`). If your computer breaks down, you can completely recover your zettelkasten by using this list and the zettel in your wooden box.
 
-3. The more the zettel are linked between each other, the higher is the use of the zettelkasten. You can also mark all zettel in the link section that have not any link yet with e.g. "999". Every few months you can search for "999" to go thought all zettel without a link to see if you have added a relevant thought in the meanwhile you can link to.
+* The more the zettel are linked between each other, the higher is the use of the zettelkasten. You can also mark all zettel in the link section that have not any link yet with e.g. "999". Every few months you can search for "999" to go thought all zettel without a link to see if you have added a relevant thought in the meanwhile you can link to.
 
-4. Every once in a while you can check if your zettelkasten is "healthy", meaning if all IDs are unique, if all links point to an existing ID and if all IDs have the correct format. You can do this manually or use the program `Check_zettelkastenHealth.py`.
+* Every once in a while you can check if your zettelkasten is "healthy", meaning if all IDs are unique, if all links point to an existing ID and if all IDs have the correct format. You can do this manually or use the program `Check_zettelkastenHealth.py`.
 
 ## Limits of the Zettelkasten
 
