@@ -24,7 +24,9 @@ The filename of every scanned "zettel" contains all the metadata of that thought
 - 170806a - Penrose-Stairs, Shepard-Scale - Movie Dunkirk - 170512f.png
 
 The name has always the following format: **[zettel_ID] - [Keywords] - [Source] - [Links to other zettel]**.
+
 Mandatory information:
+
 * [zettel_ID]
 **Format**: Date + one small letter (e.g., date 11.06.2017 in format YYMMDD plus letter "d" becomes ID 170611d).
 **Use**: That way your thoughts will appear chronologically in the zettelkasten folder (see picture above) and you can easily search relevant thoughts by a certain date. E.g. "What was the thought again I had during my vacation in June 2017" or "What where my thoughts during my internship in Summer 2016?".
