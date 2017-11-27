@@ -52,9 +52,9 @@ Of course, as with all the programs you do not necessarily need this program; yo
 
 Consciously chosen limits in this approach:
 
-*You decide to use only one language for the filenames
-*You decide to use only one photo file format for the filenames (here it is ".png")
-*Only scans of handwritten zettel enter your zettelkasten (no e.g. text-files, ".txt").
+* You decide to use only one language for the filenames
+* You decide to use only one photo file format for the filenames (here it is ".png")
+* Only scans of handwritten zettel enter your zettelkasten (no e.g. text-files, ".txt").
 
 ## Solution requirements
 
