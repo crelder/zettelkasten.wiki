@@ -61,13 +61,13 @@ Consciously chosen limits in this approach:
 After having presented the solution, an explanation follows on why the above-described solution looks like this and why it is designed to fulfill the following requirements.
 
 It is **quite some work** to insert own thoughts into a personal knowledge management system. If I am not convinced that my thoughts are well protected, or are not accessible after a certain time, I will not insert own thoughts in the first place into the system, because I am not willing to invest time to write thoughts into the system. From this **central observation** the following requirements for a potential solution derive.
-***Robustness**
+* **Robustness**
 The system should not easily break down. Moreover, if it does, you as the user should be able to completely recover its state. The system must also work without the need for maintenance (updates, etc.), therefore being easy to maintain.
-***Build to last a lifetime**
+* **Build to last a lifetime**
 The system must still work in e.g. 30 years or during your whole lifetime. This is the reason why you should not use special software for your personal knowledge management, because it always bears the threat of a "look in" of your thoughts into a certain system. Who will guarantee you, that you can still use the software in 15 years? Even if you can export your thoughts, you might not be able to work with your thoughts again. The reason could be, that the data is unstructured or messed up (software companies usually when going bankruptcy or stop a product are not very dedicated to transfering users data to another software solution, because in that state they have other sorrows - they do so only if legal requirements force them to do so.)
-***Immediate use**
+* **Immediate use**
 You should not have to enter content in the system for e.g. one year, until a useful experience is promised. The system should immediately generate an useful output and therefore experiences of genuine use (e.g. after having added e.g. 5 thoughts or having used it for 3 days). This constant feedback of use of the system keeps you motivated to continuously input data.
-***Good input**
+* **Good input**
 The quality of outcome of a system depends on the quality of input. A system must be designed in a way so that no „bad“ input enters the system. No matter how good the system is, if you enter bad input, the system will have bad output (independent from the systems‘ quality: f(shit) = shit).
 What is meant by "bad input" are thoughts that are not your own thoughts and are merely a "copy-past" of what someone else said or wrote.
 "Good input" are thoughts (even of someone else) which I am able to write down in consistent prose text using my own words and optionally enriching it with sketches, arrows, etc.
@@ -104,9 +104,9 @@ If you have to deliver a specific project with a deadline (e.g. thesis, disserta
 
 The Zettelkasten is inspired by Niklas Luhmann's zettelkasten:
 
-*Einblicke in das System der Zettel - Geheimnis um Niklas Luhmanns Zettelkasten: https://www.youtube.com/watch?v=4veq2i3teVk
-*Johannes Schmidt: Der Zettelkasten als Zweitgedächtnis Niklas Luhmanns, 30. April 2016, Kunstverein Hannover: https://vimeo.com/173128404.
-*Zeitungsartikel in der Welt (2015): https://www.welt.de/regionales/nrw/article143147819/Ein-Zettelkasten-war-Luhmanns-zweites-Gehirn.html
-*Niklas Luhmanns describes his zettelkasten: https://www.youtube.com/watch?v=mCFP5i_0ibE
-*Niklas Luhmann. Lesen Lernen. In: Short Cuts, S. 150. Verlag Zweitausendeins. ISBN 3-86150-340-9.
-*Niklas Luhmann's Zettelkasten partially digitalized. http://ds.ub.uni-bielefeld.de/viewer/ppnresolver?id=ZKLuhm.
+* Einblicke in das System der Zettel - Geheimnis um Niklas Luhmanns Zettelkasten: https://www.youtube.com/watch?v=4veq2i3teVk
+* Johannes Schmidt: Der Zettelkasten als Zweitgedächtnis Niklas Luhmanns, 30. April 2016, Kunstverein Hannover: https://vimeo.com/173128404.
+* Zeitungsartikel in der Welt (2015): https://www.welt.de/regionales/nrw/article143147819/Ein-Zettelkasten-war-Luhmanns-zweites-Gehirn.html
+* Niklas Luhmanns describes his zettelkasten: https://www.youtube.com/watch?v=mCFP5i_0ibE
+* Niklas Luhmann. Lesen Lernen. In: Short Cuts, S. 150. Verlag Zweitausendeins. ISBN 3-86150-340-9.
+* Niklas Luhmann's Zettelkasten partially digitalized. http://ds.ub.uni-bielefeld.de/viewer/ppnresolver?id=ZKLuhm.
