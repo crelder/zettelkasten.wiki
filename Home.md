@@ -23,7 +23,7 @@ The filename of every scanned "zettel" contains all the metadata of that thought
 - 170115r - Economic growth, Wealth, Social conflicts - 170128h.png“
 - 170806a - Penrose-Stairs, Shepard-Scale - Movie Dunkirk - 170512f.png
 
-The name has always the following format: [zettel_ID] - [Keywords] - [Source] - [Links to other zettel].
+The name has always the following format: **[zettel_ID] - [Keywords] - [Source] - [Links to other zettel]**.
 Mandatory information:
 * [zettel_ID]
 **Format**: Date + one small letter (e.g., date 11.06.2017 in format YYMMDD plus letter "d" becomes ID 170611d).
