@@ -23,29 +23,31 @@ The filename of every scanned "zettel" contains all the metadata of that thought
 - 170115r - Economic growth, Wealth, Social conflicts - 170128h.png“
 - 170806a - Penrose-Stairs, Shepard-Scale - Movie Dunkirk - 170512f.png
 
-The name has always the following format: [zettel_ID] - [Keywords] - [Source] - [Links to other zettel].
+The name has always the following format: **[zettel_ID] - [Keywords] - [Source] - [Links to other zettel]**.
+
 Mandatory information:
 
-**[zettel_ID]**
+* **[zettel_ID]**
 **Format**: Date + one small letter (e.g., date 11.06.2017 in format YYMMDD plus letter "d" becomes ID 170611d).
 **Use**: That way your thoughts will appear chronologically in the zettelkasten folder (see picture above) and you can easily search relevant thoughts by a certain date. E.g. "What was the thought again I had during my vacation in June 2017" or "What where my thoughts during my internship in Summer 2016?".
 %%%%%HIER NOCH BILD REIN VON SUCHE
 
-**[Keywords]**
+* **[Keywords]**
 **Format**: Keywords, separated by commas (e.g., "... - Entropie, Markoszustand, Mikrozustand - ...")
 **Use**: Find all relevant thoughts regarding a certain topic. E.g. "What are my thoughts in the zettelkasten about the topic 'Entropy'?".
 %%%%%%%(Bilder beispiele Suche Entropie)
 
 Optional information:
 
-**[Source]**
+* **[Source]**
 **Format**: For Books and articles: Author's last name, year and page (e.g., „... - Welter2011 172 - ...“).
 **Use**: Via the source field, you can rediscover a thought. E.g. „What were the thoughts that I had reading the book of Welter 2011? I want a summary.“
 **Format**: For other mediums than books and articles: a simple explanation of the "source". E.g. „... - Conversation Alex 2017- ...“, „... - Movie Dunkirk - ...“.
 **Use**: Via the source field, you can rediscover a thought. E.g., „Alex told me something interesting this year...“, „In the movie Dunkirk was something interesting I thought about. What was it again?“
 (Bilder beispiele Suchen mit genau diesen Beispielen)
 
-**[Links to other zettel]**
+
+* **[Links to other zettel]**
 **Format**: While writing a thought on a zettel, if you think of another thought/zettel in your zettelkasten, you can add its zettelnumber at the end as a link (e.g. " ... - 170415e, 170501a“).
 **Use**: The python program `link_overview.py` gives you an overview on all the connections. E.g. "This thought about complexity (ID BEISPIEL_ID) is interesting. What are relevant thoughts connected to it?
 BILDER MIT BEISPIEL KOMPLEXITÄT
@@ -53,22 +55,22 @@ Of course, as with all the programs you do not necessarily need this program; yo
 
 Consciously chosen limits in this approach:
 
-*You decide to use only one language for the filenames
-*You decide to use only one photo file format for the filenames (here it is ".png")
-*Only scans of handwritten zettel enter your zettelkasten (no e.g. text-files, ".txt").
+* You decide to use only one language for the filenames.
+* You decide to use only one photo file format for the filenames (here it is ".png").
+* Only scans of handwritten zettel enter your zettelkasten (no e.g. text-files, ".txt").
 
 ## Solution requirements
 
 After having presented the solution, an explanation follows on why the above-described solution looks like this and why it is designed to fulfill the following requirements.
 
 It is **quite some work** to insert own thoughts into a personal knowledge management system. If I am not convinced that my thoughts are well protected, or are not accessible after a certain time, I will not insert own thoughts in the first place into the system, because I am not willing to invest time to write thoughts into the system. From this **central observation** the following requirements for a potential solution derive.
-***Robustness**
+* **Robustness**
 The system should not easily break down. Moreover, if it does, you as the user should be able to completely recover its state. The system must also work without the need for maintenance (updates, etc.), therefore being easy to maintain.
-***Build to last a lifetime**
+* **Build to last a lifetime**
 The system must still work in e.g. 30 years or during your whole lifetime. This is the reason why you should not use special software for your personal knowledge management, because it always bears the threat of a "look in" of your thoughts into a certain system. Who will guarantee you, that you can still use the software in 15 years? Even if you can export your thoughts, you might not be able to work with your thoughts again. The reason could be, that the data is unstructured or messed up (software companies usually when going bankruptcy or stop a product are not very dedicated to transfering users data to another software solution, because in that state they have other sorrows - they do so only if legal requirements force them to do so.)
-***Immediate use**
+* **Immediate use**
 You should not have to enter content in the system for e.g. one year, until a useful experience is promised. The system should immediately generate an useful output and therefore experiences of genuine use (e.g. after having added e.g. 5 thoughts or having used it for 3 days). This constant feedback of use of the system keeps you motivated to continuously input data.
-***Good input**
+* **Good input**
 The quality of outcome of a system depends on the quality of input. A system must be designed in a way so that no „bad“ input enters the system. No matter how good the system is, if you enter bad input, the system will have bad output (independent from the systems‘ quality: f(shit) = shit).
 What is meant by "bad input" are thoughts that are not your own thoughts and are merely a "copy-past" of what someone else said or wrote.
 "Good input" are thoughts (even of someone else) which I am able to write down in consistent prose text using my own words and optionally enriching it with sketches, arrows, etc.
@@ -89,13 +91,13 @@ Handwritten zettel are kept in a wooden box ordered by date.
 
 ## Maintenance and advanced use
 
-1. Synchronize your folder "/zettelkasten" e.g. with dropbox (link) or owncloud (link) to have a remote backup or synchronize it to your tablet, phone or other computers.
+* Synchronize your folder "/zettelkasten" e.g. with dropbox (link) or owncloud (link) to have a remote backup or synchronize it to your tablet, phone or other computers.
 
-2. Every few months you can generate a metadata list which you print out (use the program `backup.py`). If your computer breaks down, you can completely recover your zettelkasten by using this list and the zettel in your wooden box.
+* Every few months you can generate a metadata list which you print out (use the program `backup.py`). If your computer breaks down, you can completely recover your zettelkasten by using this list and the zettel in your wooden box.
 
-3. The more the zettel are linked between each other, the higher is the use of the zettelkasten. You can also mark all zettel in the link section that have not any link yet with e.g. "999". Every few months you can search for "999" to go thought all zettel without a link to see if you have added a relevant thought in the meanwhile you can link to.
+* The more the zettel are linked between each other, the higher is the use of the zettelkasten. You can also mark all zettel in the link section that have not any link yet with e.g. "999". Every few months you can search for "999" to go thought all zettel without a link to see if you have added a relevant thought in the meanwhile you can link to.
 
-4. Every once in a while you can check if your zettelkasten is "healthy", meaning if all IDs are unique, if all links point to an existing ID and if all IDs have the correct format. You can do this manually or use the program `Check_zettelkastenHealth.py`.
+* Every once in a while you can check if your zettelkasten is "healthy", meaning if all IDs are unique, if all links point to an existing ID and if all IDs have the correct format. You can do this manually or use the program `Check_zettelkastenHealth.py`.
 
 ## Limits of the Zettelkasten
 
@@ -105,9 +107,9 @@ If you have to deliver a specific project with a deadline (e.g. thesis, disserta
 
 The Zettelkasten is inspired by Niklas Luhmann's zettelkasten:
 
-*Einblicke in das System der Zettel - Geheimnis um Niklas Luhmanns Zettelkasten: https://www.youtube.com/watch?v=4veq2i3teVk
-*Johannes Schmidt: Der Zettelkasten als Zweitgedächtnis Niklas Luhmanns, 30. April 2016, Kunstverein Hannover: https://vimeo.com/173128404.
-*Zeitungsartikel in der Welt (2015): https://www.welt.de/regionales/nrw/article143147819/Ein-Zettelkasten-war-Luhmanns-zweites-Gehirn.html
-*Niklas Luhmanns describes his zettelkasten: https://www.youtube.com/watch?v=mCFP5i_0ibE
-*Niklas Luhmann. Lesen Lernen. In: Short Cuts, S. 150. Verlag Zweitausendeins. ISBN 3-86150-340-9.
-*Niklas Luhmann's Zettelkasten partially digitalized. http://ds.ub.uni-bielefeld.de/viewer/ppnresolver?id=ZKLuhm.
+* Einblicke in das System der Zettel - Geheimnis um Niklas Luhmanns Zettelkasten: https://www.youtube.com/watch?v=4veq2i3teVk
+* Johannes Schmidt: Der Zettelkasten als Zweitgedächtnis Niklas Luhmanns, 30. April 2016, Kunstverein Hannover: https://vimeo.com/173128404.
+* Zeitungsartikel in der Welt (2015): https://www.welt.de/regionales/nrw/article143147819/Ein-Zettelkasten-war-Luhmanns-zweites-Gehirn.html
+* Niklas Luhmanns describes his zettelkasten: https://www.youtube.com/watch?v=mCFP5i_0ibE
+* Niklas Luhmann. Lesen Lernen. In: Short Cuts, S. 150. Verlag Zweitausendeins. ISBN 3-86150-340-9.
+* Niklas Luhmann's Zettelkasten partially digitalized. http://ds.ub.uni-bielefeld.de/viewer/ppnresolver?id=ZKLuhm.
