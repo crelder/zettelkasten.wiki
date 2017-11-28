@@ -25,26 +25,27 @@ The filename of every scanned "zettel" contains all the metadata of that thought
 
 The name has always the following format: [zettel_ID] - [Keywords] - [Source] - [Links to other zettel].
 Mandatory information:
-*[zettel_ID]
+
+**[zettel_ID]**
 **Format**: Date + one small letter (e.g., date 11.06.2017 in format YYMMDD plus letter "d" becomes ID 170611d).
 **Use**: That way your thoughts will appear chronologically in the zettelkasten folder (see picture above) and you can easily search relevant thoughts by a certain date. E.g. "What was the thought again I had during my vacation in June 2017" or "What where my thoughts during my internship in Summer 2016?".
 %%%%%HIER NOCH BILD REIN VON SUCHE
 
-*[Keywords]
+**[Keywords]**
 **Format**: Keywords, separated by commas (e.g., "... - Entropie, Markoszustand, Mikrozustand - ...")
 **Use**: Find all relevant thoughts regarding a certain topic. E.g. "What are my thoughts in the zettelkasten about the topic 'Entropy'?".
 %%%%%%%(Bilder beispiele Suche Entropie)
 
 Optional information:
 
-*[Source]
+**[Source]**
 **Format**: For Books and articles: Author's last name, year and page (e.g., „... - Welter2011 172 - ...“).
 **Use**: Via the source field, you can rediscover a thought. E.g. „What were the thoughts that I had reading the book of Welter 2011? I want a summary.“
 **Format**: For other mediums than books and articles: a simple explanation of the "source". E.g. „... - Conversation Alex 2017- ...“, „... - Movie Dunkirk - ...“.
 **Use**: Via the source field, you can rediscover a thought. E.g., „Alex told me something interesting this year...“, „In the movie Dunkirk was something interesting I thought about. What was it again?“
 (Bilder beispiele Suchen mit genau diesen Beispielen)
 
-*[Links to other zettel]
+**[Links to other zettel]**
 **Format**: While writing a thought on a zettel, if you think of another thought/zettel in your zettelkasten, you can add its zettelnumber at the end as a link (e.g. " ... - 170415e, 170501a“).
 **Use**: The python program `link_overview.py` gives you an overview on all the connections. E.g. "This thought about complexity (ID BEISPIEL_ID) is interesting. What are relevant thoughts connected to it?
 BILDER MIT BEISPIEL KOMPLEXITÄT
