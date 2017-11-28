@@ -1,6 +1,6 @@
 # Zettelkasten
 
-The following project proposes a personal knowledge management system that is robust, cheap, yet powerful and build to last a lifetime.
+The following project proposes a personal knowledge management system that is robust, cheap, yet powerful and built to last a lifetime.
 
 Read the following instructions to get an idea on how and why this personal knowledge management system works. If you are convinced you can download the little support programs and a working example [here](https://github.com/crelder/zettelkasten/archive/master.zip).
 
@@ -98,11 +98,11 @@ See also [this](https://strengejacke.wordpress.com/2007/08/04/lesen-lernen/) exp
 
 2. If you have written a few zettel, scan them using e.g. the free document scanner in the [dropbox app](https://www.dropbox.com/de/productivity/doc-scanner). The new scans are then synchronized to your computer, copy-paste them into the preparation directory called „zettel“.
 
-![An example of a zettel.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-2.jpeg)
+![An example of a zettel.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-2.png)
 
-![Scan the zettel e.g. with your tablet.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-3.jpeg)
+![Scan the zettel e.g. with your tablet.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-3.png)
 
-![Save the zettel in e.g. in dropbox.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-4.jpeg)
+![Save the zettel in e.g. in dropbox.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-4.png)
 
 ![The zettel appear in your dropbox folder on your PC.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-5.PNG)
 
