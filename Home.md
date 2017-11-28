@@ -104,9 +104,9 @@ See also [this](https://strengejacke.wordpress.com/2007/08/04/lesen-lernen/) exp
 
 ![Save the zettel in e.g. in dropbox.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-4.jpeg)
 
-![The zettel appear in your dropbox folder on your PC.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-5.jpeg)
+![The zettel appear in your dropbox folder on your PC.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-5.png)
 
-![Move them to the folder "/zettel" where the zettelkasten and the programs lie.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-6.jpeg)
+![Move them to the folder "/zettel" where the zettelkasten and the programs lie.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-6.png)
 
 3. Here you name all the filenames in the above described format by looking at the metadata you wrote on the zettel. You select the letter of the ID you select by looking in the folders "/zettelkasten" and "/zettel". Check if an ID with letter "a" already exists: if no, check again with letter "b" and so forth; if yes, assign the letter to get a unique ID (e.g. 170216a). You can also assign letters automatically by executing the program `buildIDs.py`, which does the same as described above and saves you some monotonous work.
 
