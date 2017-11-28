@@ -27,7 +27,8 @@ The name has always the following format:
 
 **[zettel_ID] - [Keywords] - [Source] - [Links to other zettel]**.
 
-### Mandatory information:
+
+Mandatory information:
 
 * **[zettel_ID]**
   * **Format**: Date + one small letter (e.g., date 11.06.2017 in format YYMMDD plus letter "d" becomes ID 170611d).
@@ -43,7 +44,8 @@ The name has always the following format:
 
 ![My thoughts in July 2016](https://github.com/crelder/zettelkasten/blob/master/pictures/search-topic-entropie.PNG)
 
-### Optional information:
+
+Optional information:
 
 * **[Source]**
   * **Format**: For Books and articles: Author's last name, year and page (e.g., „... - Welter2011 172 - ...“).
