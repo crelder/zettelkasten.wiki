@@ -28,37 +28,37 @@ The name has always the following format: **[zettel_ID] - [Keywords] - [Source] 
 Mandatory information:
 
 * **[zettel_ID]**
-  **Format**: Date + one small letter (e.g., date 11.06.2017 in format YYMMDD plus letter "d" becomes ID 170611d).
-  **Use**: That way your thoughts will appear chronologically in the zettelkasten folder (see picture above) and you can easily search relevant thoughts by a certain date. E.g. "What was the thought again I had during my vacation in June 2017" or "What where my thoughts during my internship in Summer 2016?".
+  * **Format**: Date + one small letter (e.g., date 11.06.2017 in format YYMMDD plus letter "d" becomes ID 170611d).
+  * **Use**: That way your thoughts will appear chronologically in the zettelkasten folder (see picture above) and you can easily search relevant thoughts by a certain date. E.g. "What was the thought again I had during my vacation in June 2017" or "What where my thoughts during my internship in Summer 2016?".
 
 ![My thoughts in June 2017](https://github.com/crelder/zettelkasten/blob/master/pictures/search-date-june.PNG)
 
 ![My thoughts in July 2016](https://github.com/crelder/zettelkasten/blob/master/pictures/search-date-2016.PNG)
 
 * **[Keywords]**
-  **Format**: Keywords, separated by commas (e.g., "... - Entropie, Markoszustand, Mikrozustand - ...")
-  **Use**: Find all relevant thoughts regarding a certain topic. E.g. "What are my thoughts in the zettelkasten about the topic 'Entropy'?".
+  * **Format**: Keywords, separated by commas (e.g., "... - Entropie, Markoszustand, Mikrozustand - ...")
+  * **Use**: Find all relevant thoughts regarding a certain topic. E.g. "What are my thoughts in the zettelkasten about the topic 'Entropy'?".
 
 ![My thoughts in July 2016](https://github.com/crelder/zettelkasten/blob/master/pictures/search-topic-entropie.PNG)
 
 Optional information:
 
 * **[Source]**
-  **Format**: For Books and articles: Author's last name, year and page (e.g., „... - Welter2011 172 - ...“).
-  **Use**: Via the source field, you can rediscover a thought. E.g. „What were the thoughts that I had reading the book of Welter 2011? I want a summary.“
+  * **Format**: For Books and articles: Author's last name, year and page (e.g., „... - Welter2011 172 - ...“).
+  * **Use**: Via the source field, you can rediscover a thought. E.g. „What were the thoughts that I had reading the book of Welter 2011? I want a summary.“
 
 ![Summary of the book the author Welter wrote in 2011](https://github.com/crelder/zettelkasten/blob/master/pictures/search-source-welter.PNG)
 
-  **Format**: For other mediums than books and articles: a simple explanation of the "source". E.g. „... - Conversation Alex 2017- ...“, „... - Movie Dunkirk - ...“.
-  **Use**: Via the source field, you can rediscover a thought. E.g., „Alex told me something interesting this year...“, „In the movie Dunkirk was something interesting I thought about. What was it again?“
+  * **Format**: For other mediums than books and articles: a simple explanation of the "source". E.g. „... - Conversation Alex 2017- ...“, „... - Movie Dunkirk - ...“.
+  * **Use**: Via the source field, you can rediscover a thought. E.g., „Alex told me something interesting this year...“, „In the movie Dunkirk was something interesting I thought about. What was it again?“
 
 ![Summary of the book the author Welter wrote in 2011](https://github.com/crelder/zettelkasten/blob/master/pictures/search-source-alex.PNG)
 
 ![Summary of the book the author Welter wrote in 2011](https://github.com/crelder/zettelkasten/blob/master/pictures/search-source-dunkirk.PNG)
 
 * **[Links to other zettel]**
-  **Format**: While writing a thought on a zettel, if you think of another thought/zettel in your zettelkasten, you can add its zettelnumber at the end as a link (e.g. " ... - 170415e, 170501a“).
-  **Use**: The python program `link_overview.py` gives you an overview on all the links. E.g. "This thought about complexity (ID 170812a) is interesting. What are relevant thoughts connected to it?
+  * **Format**: While writing a thought on a zettel, if you think of another thought/zettel in your zettelkasten, you can add its zettelnumber at the end as a link (e.g. " ... - 170415e, 170501a“).
+  * **Use**: The python program `link_overview.py` gives you an overview on all the links. E.g. "This thought about complexity (ID 170812a) is interesting. What are relevant thoughts connected to it?
 
 ![Shows all thoughts that lead to the thought 170812a and all thoughts that inspired other thoughts.](https://github.com/crelder/zettelkasten/blob/master/pictures/search-linkeOverview.PNG)
 
@@ -110,16 +110,16 @@ See also [this](https://strengejacke.wordpress.com/2007/08/04/lesen-lernen/) exp
 
 3. Here you name all the filenames in the above described format by looking at the metadata you wrote on the zettel. You select the letter of the ID you select by looking in the folders "/zettelkasten" and "/zettel". Check if an ID with letter "a" already exists: if no, check again with letter "b" and so forth; if yes, assign the letter to get a unique ID (e.g. 170216a). You can also assign letters automatically by executing the program `buildIDs.py`, which does the same as described above and saves you some monotonous work.
 
-![After you renamed the filename looking at each zettel...](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-7.jpeg)
+![After you renamed the filename looking at each zettel...](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-7.PNG)
 
-![...you can execute the program buildIDs.py to add a small letter to the filename in order to get a unique zettel ID.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-8.jpeg)
+![...you can execute the program buildIDs.py to add a small letter to the filename in order to get a unique zettel ID.](https://github.com/crelder/zettelkasten/blob/master/pictures/zettel-8.PNG)
 
 4. Zettel that have the correct file format are then moved in the folder „zettelkasten“. This folder only increases in size. It never decreases, because you never delete a thought. If you want to correct or change something on a zettel, you write a new thought on a new zettel and link this zettel to the previous zettel. Another possibility is to look for the original betel in the wooden box, change something on it and scan it again.
 Handwritten zettel are kept in a wooden box ordered by date.
 
 ## Maintenance and advanced use
 
-* Synchronize your folder "/zettelkasten" e.g. with [dropbox](http://dropbox.com) or owncloud (https://nextcloud.com) to have a remote backup or synchronize it to your other devices like tablet, phone or other computers.
+* Synchronize your folder "/zettelkasten" e.g. with [dropbox](http://dropbox.com) or [owncloud](https://nextcloud.com) to have a remote backup or synchronize it to your other devices like tablet, phone or other computers.
 
 * Every few months you can generate a metadata list which you print out (use the program `backup.py`). If your computer breaks down, you can always completely recover your zettelkasten by using this list and the zettel in your wooden box (as the ultimate backup solution).
 
@@ -135,9 +135,9 @@ If you have to deliver a specific project with a deadline (e.g. thesis, disserta
 
 The Zettelkasten is inspired by Niklas Luhmann's zettelkasten:
 
-* Einblicke in das System der Zettel - Geheimnis um Niklas Luhmanns Zettelkasten: https://www.youtube.com/watch?v=4veq2i3teVk
-* Johannes Schmidt: Der Zettelkasten als Zweitgedächtnis Niklas Luhmanns, 30. April 2016, Kunstverein Hannover: https://vimeo.com/173128404.
-* Zeitungsartikel in der Welt (2015): https://www.welt.de/regionales/nrw/article143147819/Ein-Zettelkasten-war-Luhmanns-zweites-Gehirn.html
-* Niklas Luhmanns describes his zettelkasten: https://www.youtube.com/watch?v=mCFP5i_0ibE
+* [Einblicke in das System der Zettel - Geheimnis um Niklas Luhmanns Zettelkasten](https://www.youtube.com/watch?v=4veq2i3teVk)
+* [Johannes Schmidt: Der Zettelkasten als Zweitgedächtnis Niklas Luhmanns, 30. April 2016, Kunstverein Hannover](https://vimeo.com/173128404)
+* [Zeitungsartikel in der Welt (2015)](https://www.welt.de/regionales/nrw/article143147819/Ein-Zettelkasten-war-Luhmanns-zweites-Gehirn.html)
+* [Niklas Luhmanns describes his zettelkasten](https://www.youtube.com/watch?v=mCFP5i_0ibE)
 * Niklas Luhmann. Lesen Lernen. In: Short Cuts, S. 150. Verlag Zweitausendeins. ISBN 3-86150-340-9.
-* Niklas Luhmann's Zettelkasten partially digitalized. http://ds.ub.uni-bielefeld.de/viewer/ppnresolver?id=ZKLuhm.
+* [Niklas Luhmann's Zettelkasten partially digitalized](http://ds.ub.uni-bielefeld.de/viewer/ppnresolver?id=ZKLuhm)
