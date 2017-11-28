@@ -23,7 +23,8 @@ The filename of every scanned "zettel" contains all the metadata of that thought
 - 170115r - Economic growth, Wealth, Social conflicts - 170128h.png“
 - 170806a - Penrose-Stairs, Shepard-Scale - Movie Dunkirk - 170512f.png
 
-The name has always the following format: **[zettel_ID] - [Keywords] - [Source] - [Links to other zettel]**.
+The name has always the following format:
+**[zettel_ID] - [Keywords] - [Source] - [Links to other zettel]**.
 
 ### Mandatory information:
 
