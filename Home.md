@@ -121,6 +121,12 @@ See also [this](https://strengejacke.wordpress.com/2007/08/04/lesen-lernen/) exp
 4. Zettel that have the correct file format are then moved in the folder „zettelkasten“. This folder only increases in size. It never decreases, because you never delete a thought. If you want to correct or change something on a zettel, you write a new thought on a new zettel and link this zettel to the previous zettel. Another possibility is to look for the original betel in the wooden box, change something on it and scan it again.
 Handwritten zettel are kept in a wooden box ordered by date.
 
+![...you can execute the program buildIDs.py to add a small letter to the filename in order to get a unique zettel ID.](https://github.com/crelder/zettelkasten/blob/master/pictures/wooden-box-1.JPG)
+
+![...you can execute the program buildIDs.py to add a small letter to the filename in order to get a unique zettel ID.](https://github.com/crelder/zettelkasten/blob/master/pictures/wooden-box-2.JPG)
+
+![...you can execute the program buildIDs.py to add a small letter to the filename in order to get a unique zettel ID.](https://github.com/crelder/zettelkasten/blob/master/pictures/wooden-box-3.JPG)
+
 ## Maintenance and advanced use
 
 * Synchronize your folder "/zettelkasten" e.g. with [dropbox](http://dropbox.com) or [owncloud](https://nextcloud.com) to have a remote backup or synchronize it to your other devices like tablet, phone or other computers.
