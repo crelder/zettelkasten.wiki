@@ -91,7 +91,7 @@ You should not have to enter content in the system for e.g. one year, until a us
 
 * **Good input**:
 The quality of outcome of a system depends on the quality of input. A system must be designed in a way so that no „bad“ input enters the system. No matter how good the system is, if you enter bad input, the system will have bad output (independent from the systems‘ quality: f(shit) = shit).
-What is meant by "bad input" are thoughts that are not your own thoughts and are merely a "copy-past" of what someone else said or wrote.
+What is meant by "bad input" are thoughts that are not your own thoughts and are merely a "copy-paste" of what someone else said or wrote.
 "Good input" are thoughts (even of someone else) which I am able to write down in consistent prose text using my own words and optionally enriching it with sketches, arrows, etc.
 See also [this](https://strengejacke.wordpress.com/2007/08/04/lesen-lernen/) explanation on how to read.
 
